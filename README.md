@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy 🤠
 
-<!--
-**clover-fire891/clover-fire891** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **clover-fire891**, a ml enthusiast.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🚀 Performance matters
+- 👯 Looking to collaborate on open source
+- 💬 Ask me anything about code
+
+## Tech
+
+`Flask` `Spring` `Sinatra` `gRPC` `PHP` `Astro`
+
+---
+
+_Tests first._
